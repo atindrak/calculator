@@ -1,0 +1,73 @@
+body{
+    margin: 0;
+    min-height: 100vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    padding-top: 90px;
+    zoom:2;
+}
+
+.calci{
+    background-color: grey;
+    height: 265px;
+    border-radius: 1%;
+}
+.display{
+    background-color: white;
+    color: black;
+    height: 50px;
+    width: 140px;
+    margin: 5px;
+    border-radius: 10%;
+}
+.clear{
+    display: flex;
+    justify-content: right;
+}
+.clear button{
+    margin-right: 5px;
+    font-size: large;
+}
+.buttons{
+    display: flex;
+    margin-top:5px;
+    margin-bottom:8px;
+    justify-content: space-around;
+}
+.numbers{
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+    justify-content: center;
+    /* border:2px solid red; */
+    zoom: 1.25;
+}
+.one,.two,.three,.four,.five,.six,.seven,.eight,.nine,.zero{
+    font-size: large;   
+}
+.operators{
+    display: flex;
+    flex-direction: column;
+    zoom: 1.15;
+    gap:3px;
+}
+.plus,.diff,.mul,.div{
+    font-size: large;
+}
+
+.firstRow,.thirdRow,.secondRow,.finalRow{
+    display: flex;
+    justify-content: space-around;
+    gap:3px;
+}
+.firstRow .one{
+    width: 20px;
+    padding-right: 5px;
+}
+.numbers .finalRow{
+    display: flex;
+    justify-content: center;
+}
