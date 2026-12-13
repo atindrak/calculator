@@ -4,9 +4,9 @@ body{
     background-color: black;
     color: white;
     display: flex;
-    justify-content: center;
-    /* align-items: center; */
-    padding-top: 90px;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 30px;
     zoom:2;
 }
 
@@ -22,6 +22,10 @@ body{
     width: 140px;
     margin: 5px;
     border-radius: 10%;
+    padding-right: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
 }
 .clear{
     display: flex;
@@ -42,7 +46,6 @@ body{
     flex-direction: column;
     gap:3px;
     justify-content: center;
-    /* border:2px solid red; */
     zoom: 1.25;
 }
 .one,.two,.three,.four,.five,.six,.seven,.eight,.nine,.zero{
